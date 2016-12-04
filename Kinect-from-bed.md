@@ -1,0 +1,1 @@
+You are ill, long staying in bed, have to exercise Your arms, use Kinect in half body mode.    
